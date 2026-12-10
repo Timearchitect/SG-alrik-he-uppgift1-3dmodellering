@@ -1,0 +1,57 @@
+// how does a bool variable deklaration look like?
+
+1 booelean foo = "true";
+2 bool bar = true;   // CORRECT
+3 "bool" foo = "true";
+4 Boolean foo = False;
+5 foo bool = true;
+
+
+// naming konvention on methods?
+// what is correct names for methods?
+1 good-stuff()
+2 fooBar?()
+3 AllIsGood()  // Correct
+4 allisnotgood()
+5 2addition()
+
+
+// villkor / conditions 
+// what is not a conditions?
+
+1 x += 1   // x öka med 1   x = x + 1
+2 x >= 2   // x är större eller likamed än 2 ?
+3 x > 3    // x är större än 3?
+4 x || x > 2  // x är sant eller x är större än 2 ?
+5 x != 5      // x är inte likamed 5 ?
+
+// if statements 
+string name = "ALRIK"
+if( name == "alrik")  Console.WriteLine( "YES");
+else if( name == "Alrik" ){
+   Console.WriteLine("YEA ");
+} else if( name != ""){
+   Console.WriteLine("No ");
+}
+else 
+   Console.WriteLine("No!!! ");
+
+1 its an error becaus the first CW on if is on the same line
+2 name i triggering the console into writing "YEA "
+3 this will never console out "No!!! "
+4 there is 2 errors about missing curly brackets 
+5 you cant have multiple else and its an error because of that
+6 if name is "" then it consoles out "No!!! "
+
+
+
+// what are the differance between method and a function
+
+1 function has parameters , not parentess
+2 methods always have 1 or more arguments
+3 methods are functions inside objects
+4 methods and funtions are the same but it depends on the klass
+5 method needs to have a scope (public/private) and a function doesn't
+
+
+
