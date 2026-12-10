@@ -1,4 +1,4 @@
-﻿
+﻿// TEST SPEL I TERMINALEN
 // by: ALRIK HE
 // date: 2026-12-10 
 
